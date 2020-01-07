@@ -9,5 +9,5 @@
 * List of skill powers
 * Create and edit skills via files
 
-### API
+## API
 * Create custom skill powers

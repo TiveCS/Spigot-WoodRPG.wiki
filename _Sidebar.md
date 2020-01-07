@@ -1,12 +1,11 @@
-### General
+## General
 * [Permissions](https://github.com/TiveCS/Spigot-WoodRPG/wiki/Permission)
 * [Commands](https://github.com/TiveCS/Spigot-WoodRPG/wiki/Commands)
-
-### Configuration
+## Configuration
 * Editing menu styles
 * About config.yml
 
-### Skills
+## Skills
 * List of skill powers
 * Create and edit skills via files
 

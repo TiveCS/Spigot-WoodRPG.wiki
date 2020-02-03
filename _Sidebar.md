@@ -6,8 +6,8 @@
 * About config.yml
 
 ## Skills
-* List of skill powers
-* Create and edit skills via files
+* [List of skill powers](https://github.com/TiveCS/Spigot-WoodRPG/wiki/List-of-Skills-Power)
+* [Create and edit skills via files](https://github.com/TiveCS/Spigot-WoodRPG/wiki/Create-and-Edit-Skills-via-files)
 
 ## API
 * Create custom skill powers

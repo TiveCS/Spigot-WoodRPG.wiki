@@ -16,3 +16,6 @@
 ### Special Powers
 |Id|Display Name|Description|
 |--|------------|-----------|
+|Warp|warp|Teleport target to front of target with given length|
+|SpinAttack|spinattack|Damage entities within given radius and damage|
+|SmackCharge|smackcharge|Damage entities near user with twice attack and knockback. Maximum entities that damaged can be configure|
